@@ -1,0 +1,8 @@
+grpcio==1.76.0
+grpcio-reflection==1.76.0
+motor==3.7.1
+dnspython==2.7.0
+grpcio-tools==1.76.0
+protobuf==6.33.1
+typing_extensions==4.15.0
+pymongo==4.15.4
